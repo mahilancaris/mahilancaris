@@ -1,0 +1,6 @@
+.venv/
+__pycache__/
+_screenshots/
+_test_long/
+assets/_debug_cutout.png
+*.pyc

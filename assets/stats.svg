@@ -1,0 +1,156 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 680" width="1000" height="680" role="img" aria-label="GitHub stats for mahilancaris">
+  <title>Mahilan Christy — GitHub Stats</title>
+  <defs>
+    
+  <linearGradient id="st-bg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <stop offset="0%" stop-color="#080808"/>
+    <stop offset="48%" stop-color="#101010"/>
+    <stop offset="82%" stop-color="#191919"/>
+    <stop offset="100%" stop-color="#080808"/>
+  </linearGradient>
+  <radialGradient id="st-aurora-a" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#E50914" stop-opacity="0.30"/>
+    <stop offset="55%" stop-color="#8B0000" stop-opacity="0.14"/>
+    <stop offset="100%" stop-color="#8B0000" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="st-aurora-b" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#FF2020" stop-opacity="0.22"/>
+    <stop offset="60%" stop-color="#E50914" stop-opacity="0.09"/>
+    <stop offset="100%" stop-color="#8B0000" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="st-aurora-c" cx="50%" cy="50%" r="50%">
+    <stop offset="0%" stop-color="#8B0000" stop-opacity="0.28"/>
+    <stop offset="65%" stop-color="#8B0000" stop-opacity="0.07"/>
+    <stop offset="100%" stop-color="#080808" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="st-dotgrid" width="22" height="22" patternUnits="userSpaceOnUse">
+    <circle cx="11" cy="11" r="0.9" fill="#E50914" fill-opacity="0.11"/>
+  </pattern>
+  <filter id="st-glow" x="-30%" y="-30%" width="160%" height="160%">
+    <feGaussianBlur stdDeviation="3.2" result="blur"/>
+    <feMerge>
+      <feMergeNode in="blur"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+  <filter id="st-softglow" x="-40%" y="-40%" width="180%" height="180%">
+    <feGaussianBlur stdDeviation="5.5" result="blur"/>
+    <feMerge>
+      <feMergeNode in="blur"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+
+    <style>
+      
+  .aurora-a { animation: driftA 18s ease-in-out infinite alternate; transform-origin: center; }
+  .aurora-b { animation: driftB 22s ease-in-out infinite alternate; transform-origin: center; }
+  .aurora-c { animation: driftC 16s ease-in-out infinite alternate; transform-origin: center; }
+  .twinkle { animation: twinkle 3.6s ease-in-out infinite; }
+  .bokeh { animation: floatBokeh 13s ease-in-out infinite alternate; }
+  @keyframes driftA { from { transform: translate(-18px, -10px) scale(1); } to { transform: translate(26px, 16px) scale(1.08); } }
+  @keyframes driftB { from { transform: translate(20px, -12px) scale(1.05); } to { transform: translate(-24px, 18px) scale(0.96); } }
+  @keyframes driftC { from { transform: translate(-16px, 8px) scale(0.98); } to { transform: translate(18px, -12px) scale(1.06); } }
+  @keyframes twinkle { 0%, 100% { opacity: 0.16; } 50% { opacity: 0.92; } }
+  @keyframes floatBokeh { from { transform: translate(0px, 6px); opacity: 0.035; } to { transform: translate(10px, -12px); opacity: 0.085; } }
+
+      .txt { font-family: 'Segoe UI', -apple-system, BlinkMacSystemFont, 'Helvetica Neue', Arial, sans-serif; }
+      .mono { font-family: 'Cascadia Code', 'SFMono-Regular', Consolas, 'Liberation Mono', monospace; }
+      .tile { opacity: 0; animation: tileIn 0.65s ease-out forwards; }
+      @keyframes tileIn {
+        from { opacity: 0; transform: translateY(10px); }
+        to { opacity: 1; transform: translateY(0); }
+      }
+      .draw-line { animation: drawChart 1.6s cubic-bezier(0.22, 1, 0.36, 1) forwards; }
+      @keyframes drawChart { to { stroke-dashoffset: 0; } }
+      .donut-seg { opacity: 0; animation: segFade 0.8s ease-out forwards; }
+      @keyframes segFade { to { opacity: 1; } }
+    </style>
+  </defs>
+  
+  <rect x="0" y="0" width="1000" height="680" rx="20" fill="url(#st-bg)"/>
+  <ellipse class="aurora-a" cx="200" cy="170" rx="360" ry="394" fill="url(#st-aurora-a)"/>
+  <ellipse class="aurora-b" cx="800" cy="218" rx="340" ry="374" fill="url(#st-aurora-b)"/>
+  <ellipse class="aurora-c" cx="520" cy="626" rx="420" ry="306" fill="url(#st-aurora-c)"/>
+  <rect x="0" y="0" width="1000" height="680" rx="20" fill="url(#st-dotgrid)"/>
+  <g><circle class="bokeh" cx="345.4" cy="279.3" r="26.8" fill="#BDBDBD" fill-opacity="0.045" style="animation-delay:-2.60s;animation-duration:12.16s"/><circle class="bokeh" cx="855.4" cy="44.7" r="41.4" fill="#BDBDBD" fill-opacity="0.045" style="animation-delay:-2.26s;animation-duration:15.88s"/><circle class="bokeh" cx="867.0" cy="602.7" r="31.9" fill="#BDBDBD" fill-opacity="0.045" style="animation-delay:-5.13s;animation-duration:10.83s"/><circle class="bokeh" cx="347.5" cy="104.0" r="17.4" fill="#BDBDBD" fill-opacity="0.045" style="animation-delay:-5.54s;animation-duration:12.24s"/><circle class="bokeh" cx="243.6" cy="590.8" r="40.3" fill="#BDBDBD" fill-opacity="0.045" style="animation-delay:-3.68s;animation-duration:11.78s"/><circle class="bokeh" cx="144.8" cy="100.5" r="34.3" fill="#BDBDBD" fill-opacity="0.045" style="animation-delay:-5.48s;animation-duration:13.84s"/><circle class="bokeh" cx="275.8" cy="122.7" r="41.1" fill="#BDBDBD" fill-opacity="0.045" style="animation-delay:-4.58s;animation-duration:12.94s"/><circle class="bokeh" cx="579.5" cy="54.2" r="20.1" fill="#BDBDBD" fill-opacity="0.045" style="animation-delay:-5.84s;animation-duration:10.19s"/><circle class="bokeh" cx="781.0" cy="128.0" r="38.0" fill="#BDBDBD" fill-opacity="0.045" style="animation-delay:-0.92s;animation-duration:10.60s"/><circle class="bokeh" cx="657.1" cy="620.6" r="31.3" fill="#BDBDBD" fill-opacity="0.045" style="animation-delay:-5.43s;animation-duration:14.05s"/></g>
+  <g><circle class="twinkle" cx="612.9" cy="595.9" r="1.3" fill="#FFFFFF" style="animation-delay:3.20s;animation-duration:5.05s"/><circle class="twinkle" cx="519.8" cy="493.4" r="1.7" fill="#FFFFFF" style="animation-delay:3.86s;animation-duration:2.89s"/><circle class="twinkle" cx="181.2" cy="666.0" r="1.7" fill="#FFFFFF" style="animation-delay:1.17s;animation-duration:4.58s"/><circle class="twinkle" cx="181.1" cy="248.3" r="1.3" fill="#FFFFFF" style="animation-delay:1.03s;animation-duration:3.13s"/><circle class="twinkle" cx="507.3" cy="436.5" r="1.2" fill="#FFFFFF" style="animation-delay:2.97s;animation-duration:5.16s"/><circle class="twinkle" cx="71.1" cy="194.6" r="0.9" fill="#FFFFFF" style="animation-delay:3.05s;animation-duration:3.79s"/><circle class="twinkle" cx="441.6" cy="174.1" r="1.7" fill="#FFFFFF" style="animation-delay:3.42s;animation-duration:3.87s"/><circle class="twinkle" cx="813.2" cy="163.6" r="1.2" fill="#FFFFFF" style="animation-delay:4.31s;animation-duration:3.35s"/><circle class="twinkle" cx="156.8" cy="33.1" r="1.6" fill="#FFFFFF" style="animation-delay:3.69s;animation-duration:2.92s"/><circle class="twinkle" cx="479.0" cy="272.0" r="1.2" fill="#FFFFFF" style="animation-delay:1.06s;animation-duration:3.72s"/><circle class="twinkle" cx="154.2" cy="616.7" r="1.0" fill="#FFFFFF" style="animation-delay:2.41s;animation-duration:4.34s"/><circle class="twinkle" cx="651.8" cy="323.1" r="1.4" fill="#FFFFFF" style="animation-delay:4.21s;animation-duration:3.22s"/><circle class="twinkle" cx="211.4" cy="210.2" r="1.7" fill="#FFFFFF" style="animation-delay:1.91s;animation-duration:3.74s"/><circle class="twinkle" cx="92.7" cy="94.8" r="1.6" fill="#FFFFFF" style="animation-delay:1.03s;animation-duration:3.91s"/><circle class="twinkle" cx="247.1" cy="216.1" r="1.0" fill="#FFFFFF" style="animation-delay:4.09s;animation-duration:4.30s"/><circle class="twinkle" cx="487.1" cy="162.2" r="1.8" fill="#FFFFFF" style="animation-delay:2.53s;animation-duration:3.12s"/><circle class="twinkle" cx="192.1" cy="635.2" r="1.2" fill="#FFFFFF" style="animation-delay:1.85s;animation-duration:3.03s"/><circle class="twinkle" cx="860.1" cy="173.1" r="1.5" fill="#FFFFFF" style="animation-delay:3.25s;animation-duration:4.09s"/><circle class="twinkle" cx="380.4" cy="182.8" r="1.6" fill="#FFFFFF" style="animation-delay:1.16s;animation-duration:4.28s"/><circle class="twinkle" cx="940.8" cy="617.4" r="1.6" fill="#FFFFFF" style="animation-delay:2.68s;animation-duration:3.18s"/><circle class="twinkle" cx="801.9" cy="609.0" r="1.2" fill="#FFFFFF" style="animation-delay:0.28s;animation-duration:4.08s"/><circle class="twinkle" cx="434.1" cy="569.3" r="1.7" fill="#FFFFFF" style="animation-delay:1.94s;animation-duration:4.08s"/><circle class="twinkle" cx="480.8" cy="445.9" r="1.6" fill="#FFFFFF" style="animation-delay:2.97s;animation-duration:3.32s"/><circle class="twinkle" cx="793.0" cy="47.0" r="1.1" fill="#FFFFFF" style="animation-delay:2.50s;animation-duration:2.86s"/><circle class="twinkle" cx="598.9" cy="222.9" r="1.2" fill="#FFFFFF" style="animation-delay:0.36s;animation-duration:3.71s"/><circle class="twinkle" cx="574.4" cy="43.9" r="1.8" fill="#FFFFFF" style="animation-delay:4.42s;animation-duration:4.05s"/><circle class="twinkle" cx="550.1" cy="549.0" r="1.6" fill="#FFFFFF" style="animation-delay:3.00s;animation-duration:3.94s"/><circle class="twinkle" cx="520.0" cy="250.7" r="0.9" fill="#FFFFFF" style="animation-delay:3.50s;animation-duration:4.40s"/><circle class="twinkle" cx="22.0" cy="522.5" r="2.0" fill="#FFFFFF" style="animation-delay:1.84s;animation-duration:5.00s"/><circle class="twinkle" cx="226.9" cy="426.9" r="1.8" fill="#FFFFFF" style="animation-delay:1.83s;animation-duration:3.50s"/><circle class="twinkle" cx="149.0" cy="369.4" r="1.2" fill="#FFFFFF" style="animation-delay:2.14s;animation-duration:4.28s"/><circle class="twinkle" cx="243.9" cy="278.7" r="0.8" fill="#FFFFFF" style="animation-delay:2.98s;animation-duration:4.56s"/><circle class="twinkle" cx="301.6" cy="149.7" r="1.6" fill="#FFFFFF" style="animation-delay:2.04s;animation-duration:4.76s"/><circle class="twinkle" cx="740.3" cy="308.3" r="1.3" fill="#FFFFFF" style="animation-delay:2.61s;animation-duration:4.24s"/><circle class="twinkle" cx="476.7" cy="369.6" r="1.2" fill="#FFFFFF" style="animation-delay:3.12s;animation-duration:3.97s"/><circle class="twinkle" cx="145.7" cy="426.6" r="1.2" fill="#FFFFFF" style="animation-delay:1.52s;animation-duration:4.20s"/><circle class="twinkle" cx="857.4" cy="276.2" r="1.3" fill="#FFFFFF" style="animation-delay:2.87s;animation-duration:4.84s"/><circle class="twinkle" cx="790.0" cy="660.5" r="0.9" fill="#FFFFFF" style="animation-delay:2.39s;animation-duration:3.67s"/><circle class="twinkle" cx="369.7" cy="215.9" r="1.5" fill="#FFFFFF" style="animation-delay:3.41s;animation-duration:4.38s"/><circle class="twinkle" cx="87.1" cy="318.0" r="1.8" fill="#FFFFFF" style="animation-delay:1.74s;animation-duration:3.47s"/><circle class="twinkle" cx="362.0" cy="413.4" r="1.2" fill="#FFFFFF" style="animation-delay:0.78s;animation-duration:2.83s"/><circle class="twinkle" cx="143.9" cy="458.0" r="0.9" fill="#FFFFFF" style="animation-delay:1.48s;animation-duration:3.46s"/><circle class="twinkle" cx="800.4" cy="556.1" r="0.9" fill="#FFFFFF" style="animation-delay:0.62s;animation-duration:3.41s"/><circle class="twinkle" cx="166.6" cy="326.1" r="1.9" fill="#FFFFFF" style="animation-delay:1.81s;animation-duration:4.43s"/><circle class="twinkle" cx="508.7" cy="616.8" r="1.3" fill="#FFFFFF" style="animation-delay:2.98s;animation-duration:3.08s"/><circle class="twinkle" cx="377.3" cy="35.4" r="1.4" fill="#FFFFFF" style="animation-delay:2.86s;animation-duration:3.26s"/><circle class="twinkle" cx="481.9" cy="459.3" r="1.2" fill="#FFFFFF" style="animation-delay:4.20s;animation-duration:2.98s"/><circle class="twinkle" cx="364.1" cy="654.4" r="2.0" fill="#FFFFFF" style="animation-delay:2.23s;animation-duration:3.22s"/></g>
+  <rect x="0.75" y="0.75" width="998.5" height="678.5" rx="20" fill="none" stroke="#E50914" stroke-opacity="0.22" stroke-width="1.2"/>
+
+  <g>
+    <g class="tile" style="animation-delay:0.12s">
+      <rect x="28" y="30" width="176" height="92" rx="16" fill="#ffffff" fill-opacity="0.05" stroke="#E50914" stroke-opacity="0.22"/>
+      <rect x="48" y="30" width="136" height="2.5" rx="1.2" fill="#FFFFFF" fill-opacity="0.82"/>
+      <text class="txt" x="116.0" y="76" text-anchor="middle" font-size="30" font-weight="700" fill="#FFFFFF" filter="url(#st-glow)">0</text>
+      <text class="mono" x="116.0" y="102" text-anchor="middle" font-size="10.5" letter-spacing="1.4" fill="#BDBDBD">STARS</text>
+    </g>
+    <g class="tile" style="animation-delay:0.21s">
+      <rect x="220" y="30" width="176" height="92" rx="16" fill="#ffffff" fill-opacity="0.05" stroke="#E50914" stroke-opacity="0.22"/>
+      <rect x="240" y="30" width="136" height="2.5" rx="1.2" fill="#BDBDBD" fill-opacity="0.82"/>
+      <text class="txt" x="308.0" y="76" text-anchor="middle" font-size="30" font-weight="700" fill="#FFFFFF" filter="url(#st-glow)">0</text>
+      <text class="mono" x="308.0" y="102" text-anchor="middle" font-size="10.5" letter-spacing="1.4" fill="#BDBDBD">FORKS</text>
+    </g>
+    <g class="tile" style="animation-delay:0.30s">
+      <rect x="412" y="30" width="176" height="92" rx="16" fill="#ffffff" fill-opacity="0.05" stroke="#E50914" stroke-opacity="0.22"/>
+      <rect x="432" y="30" width="136" height="2.5" rx="1.2" fill="#BDBDBD" fill-opacity="0.82"/>
+      <text class="txt" x="500.0" y="76" text-anchor="middle" font-size="30" font-weight="700" fill="#FFFFFF" filter="url(#st-glow)">0</text>
+      <text class="mono" x="500.0" y="102" text-anchor="middle" font-size="10.5" letter-spacing="1.4" fill="#BDBDBD">FOLLOWERS</text>
+    </g>
+    <g class="tile" style="animation-delay:0.39s">
+      <rect x="604" y="30" width="176" height="92" rx="16" fill="#ffffff" fill-opacity="0.05" stroke="#E50914" stroke-opacity="0.22"/>
+      <rect x="624" y="30" width="136" height="2.5" rx="1.2" fill="#E50914" fill-opacity="0.82"/>
+      <text class="txt" x="692.0" y="76" text-anchor="middle" font-size="30" font-weight="700" fill="#FFFFFF" filter="url(#st-glow)">8</text>
+      <text class="mono" x="692.0" y="102" text-anchor="middle" font-size="10.5" letter-spacing="1.4" fill="#BDBDBD">CONTRIBS (1Y)</text>
+    </g>
+    <g class="tile" style="animation-delay:0.48s">
+      <rect x="796" y="30" width="176" height="92" rx="16" fill="#ffffff" fill-opacity="0.05" stroke="#E50914" stroke-opacity="0.22"/>
+      <rect x="816" y="30" width="136" height="2.5" rx="1.2" fill="#E50914" fill-opacity="0.82"/>
+      <text class="txt" x="884.0" y="76" text-anchor="middle" font-size="30" font-weight="700" fill="#FFFFFF" filter="url(#st-glow)">2</text>
+      <text class="mono" x="884.0" y="102" text-anchor="middle" font-size="10.5" letter-spacing="1.4" fill="#BDBDBD">PUBLIC REPOS</text>
+    </g></g>
+  
+  <g>
+    <rect x="28" y="146" width="462" height="232" rx="16" fill="#ffffff" fill-opacity="0.045" stroke="#E50914" stroke-opacity="0.20"/>
+    <text class="txt" x="48" y="172" font-size="14" font-weight="700" fill="#FFFFFF">Daily Contributions</text>
+    <text class="txt" x="472" y="172" text-anchor="end" font-size="11" fill="#BDBDBD">Last 30 days · 0 total</text>
+    <line x1="74.0" y1="342.0" x2="470.0" y2="342.0" stroke="#E50914" stroke-opacity="0.12" stroke-dasharray="3 4"/><text class="mono" x="66.0" y="345.5" text-anchor="end" font-size="10" fill="#BDBDBD">0</text><line x1="74.0" y1="272.0" x2="470.0" y2="272.0" stroke="#E50914" stroke-opacity="0.12" stroke-dasharray="3 4"/><text class="mono" x="66.0" y="275.5" text-anchor="end" font-size="10" fill="#BDBDBD">2</text><line x1="74.0" y1="202.0" x2="470.0" y2="202.0" stroke="#E50914" stroke-opacity="0.12" stroke-dasharray="3 4"/><text class="mono" x="66.0" y="205.5" text-anchor="end" font-size="10" fill="#BDBDBD">4</text>
+    <path d="M 74.0 342.0 L 87.7 342.0 L 101.3 342.0 L 115.0 342.0 L 128.6 342.0 L 142.3 342.0 L 155.9 342.0 L 169.6 342.0 L 183.2 342.0 L 196.9 342.0 L 210.6 342.0 L 224.2 342.0 L 237.9 342.0 L 251.5 342.0 L 265.2 342.0 L 278.8 342.0 L 292.5 342.0 L 306.1 342.0 L 319.8 342.0 L 333.4 342.0 L 347.1 342.0 L 360.8 342.0 L 374.4 342.0 L 388.1 342.0 L 401.7 342.0 L 415.4 342.0 L 429.0 342.0 L 442.7 342.0 L 456.3 342.0 L 470.0 342.0 L 470.0 342.0 L 74.0 342.0 Z" fill="#E50914" fill-opacity="0.10"/>
+    <path class="draw-line" d="M 74.0 342.0 L 87.7 342.0 L 101.3 342.0 L 115.0 342.0 L 128.6 342.0 L 142.3 342.0 L 155.9 342.0 L 169.6 342.0 L 183.2 342.0 L 196.9 342.0 L 210.6 342.0 L 224.2 342.0 L 237.9 342.0 L 251.5 342.0 L 265.2 342.0 L 278.8 342.0 L 292.5 342.0 L 306.1 342.0 L 319.8 342.0 L 333.4 342.0 L 347.1 342.0 L 360.8 342.0 L 374.4 342.0 L 388.1 342.0 L 401.7 342.0 L 415.4 342.0 L 429.0 342.0 L 442.7 342.0 L 456.3 342.0 L 470.0 342.0" fill="none" stroke="#E50914" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+          stroke-dasharray="406.0" stroke-dashoffset="406.0" style="animation-delay:0.55s"/>
+    
+    <text class="mono" x="74.0" y="360.0" font-size="9.5" fill="#BDBDBD">11-27</text>
+    <text class="mono" x="272.0" y="360.0" text-anchor="middle" font-size="9.5" fill="#BDBDBD">12-12</text>
+    <text class="mono" x="470.0" y="360.0" text-anchor="end" font-size="9.5" fill="#BDBDBD">12-26</text>
+  </g>
+  
+  <g>
+    <rect x="510" y="146" width="462" height="232" rx="16" fill="#ffffff" fill-opacity="0.045" stroke="#E50914" stroke-opacity="0.20"/>
+    <text class="txt" x="530" y="172" font-size="14" font-weight="700" fill="#FFFFFF">Cumulative Forks</text>
+    <text class="txt" x="954" y="172" text-anchor="end" font-size="11" fill="#BDBDBD">Last 30 days · 0 total</text>
+    <line x1="556.0" y1="342.0" x2="952.0" y2="342.0" stroke="#E50914" stroke-opacity="0.12" stroke-dasharray="3 4"/><text class="mono" x="548.0" y="345.5" text-anchor="end" font-size="10" fill="#BDBDBD">0</text><line x1="556.0" y1="272.0" x2="952.0" y2="272.0" stroke="#E50914" stroke-opacity="0.12" stroke-dasharray="3 4"/><text class="mono" x="548.0" y="275.5" text-anchor="end" font-size="10" fill="#BDBDBD">2</text><line x1="556.0" y1="202.0" x2="952.0" y2="202.0" stroke="#E50914" stroke-opacity="0.12" stroke-dasharray="3 4"/><text class="mono" x="548.0" y="205.5" text-anchor="end" font-size="10" fill="#BDBDBD">4</text>
+    <path d="M 556.0 342.0 L 569.7 342.0 L 583.3 342.0 L 597.0 342.0 L 610.6 342.0 L 624.3 342.0 L 637.9 342.0 L 651.6 342.0 L 665.2 342.0 L 678.9 342.0 L 692.6 342.0 L 706.2 342.0 L 719.9 342.0 L 733.5 342.0 L 747.2 342.0 L 760.8 342.0 L 774.5 342.0 L 788.1 342.0 L 801.8 342.0 L 815.4 342.0 L 829.1 342.0 L 842.8 342.0 L 856.4 342.0 L 870.1 342.0 L 883.7 342.0 L 897.4 342.0 L 911.0 342.0 L 924.7 342.0 L 938.3 342.0 L 952.0 342.0 L 952.0 342.0 L 556.0 342.0 Z" fill="#BDBDBD" fill-opacity="0.10"/>
+    <path class="draw-line" d="M 556.0 342.0 L 569.7 342.0 L 583.3 342.0 L 597.0 342.0 L 610.6 342.0 L 624.3 342.0 L 637.9 342.0 L 651.6 342.0 L 665.2 342.0 L 678.9 342.0 L 692.6 342.0 L 706.2 342.0 L 719.9 342.0 L 733.5 342.0 L 747.2 342.0 L 760.8 342.0 L 774.5 342.0 L 788.1 342.0 L 801.8 342.0 L 815.4 342.0 L 829.1 342.0 L 842.8 342.0 L 856.4 342.0 L 870.1 342.0 L 883.7 342.0 L 897.4 342.0 L 911.0 342.0 L 924.7 342.0 L 938.3 342.0 L 952.0 342.0" fill="none" stroke="#BDBDBD" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"
+          stroke-dasharray="406.0" stroke-dashoffset="406.0" style="animation-delay:0.85s"/>
+    
+    <text class="mono" x="556.0" y="360.0" font-size="9.5" fill="#BDBDBD">11-27</text>
+    <text class="mono" x="754.0" y="360.0" text-anchor="middle" font-size="9.5" fill="#BDBDBD">12-12</text>
+    <text class="mono" x="952.0" y="360.0" text-anchor="end" font-size="9.5" fill="#BDBDBD">12-26</text>
+  </g>
+  
+  <g>
+    <rect x="28" y="402" width="462" height="242" rx="16" fill="#ffffff" fill-opacity="0.045" stroke="#E50914" stroke-opacity="0.20"/>
+    <text class="txt" x="48" y="428" font-size="14" font-weight="700" fill="#FFFFFF">Languages by Bytes</text>
+    <text class="txt" x="472" y="428" text-anchor="end" font-size="11" fill="#BDBDBD">All public non-fork repos</text>
+    <circle class="donut-seg" cx="136" cy="535.0" r="62" fill="none" stroke="#E50914" stroke-width="20" stroke-dasharray="220.71 389.56" stroke-dashoffset="-0.00" transform="rotate(-90 136 535.0)" style="animation-delay:1.10s"/><circle class="donut-seg" cx="136" cy="535.0" r="62" fill="none" stroke="#FFFFFF" stroke-width="20" stroke-dasharray="151.04 389.56" stroke-dashoffset="-220.71" transform="rotate(-90 136 535.0)" style="animation-delay:1.28s"/><circle class="donut-seg" cx="136" cy="535.0" r="62" fill="none" stroke="#BDBDBD" stroke-width="20" stroke-dasharray="17.81 389.56" stroke-dashoffset="-371.75" transform="rotate(-90 136 535.0)" style="animation-delay:1.46s"/><text class="txt" x="136" y="533.0" text-anchor="middle" font-size="16" font-weight="700" fill="#FFFFFF">3</text><text class="txt" x="136" y="549.0" text-anchor="middle" font-size="9.5" fill="#BDBDBD">GROUPS</text>
+    <rect x="234" y="478" width="11" height="11" rx="3" fill="#E50914"/><text class="txt" x="254" y="488" font-size="12.5" font-weight="600" fill="#FFFFFF">TypeScript</text><text class="mono" x="470" y="488" text-anchor="end" font-size="11.5" fill="#E50914">56.7%</text><text class="mono" x="254" y="503" font-size="10.2" fill="#BDBDBD">187.3 KB</text><rect x="234" y="514" width="11" height="11" rx="3" fill="#FFFFFF"/><text class="txt" x="254" y="524" font-size="12.5" font-weight="600" fill="#FFFFFF">Python</text><text class="mono" x="470" y="524" text-anchor="end" font-size="11.5" fill="#E50914">38.8%</text><text class="mono" x="254" y="539" font-size="10.2" fill="#BDBDBD">128.2 KB</text><rect x="234" y="550" width="11" height="11" rx="3" fill="#BDBDBD"/><text class="txt" x="254" y="560" font-size="12.5" font-weight="600" fill="#FFFFFF">Other</text><text class="mono" x="470" y="560" text-anchor="end" font-size="11.5" fill="#E50914">4.6%</text><text class="mono" x="254" y="575" font-size="10.2" fill="#BDBDBD">15.1 KB (Shell, CSS, JavaScript…)</text>
+  </g>
+  
+  <g>
+    <rect x="510" y="402" width="462" height="242" rx="16" fill="#ffffff" fill-opacity="0.045" stroke="#E50914" stroke-opacity="0.20"/>
+    <text class="txt" x="530" y="428" font-size="14" font-weight="700" fill="#FFFFFF">Stars by Repo</text>
+    <text class="txt" x="954" y="428" text-anchor="end" font-size="11" fill="#BDBDBD">0 total stars</text>
+    <circle cx="618" cy="535.0" r="62" fill="none" stroke="#E50914" stroke-opacity="0.16" stroke-width="20"/><text class="txt" x="618" y="539.0" text-anchor="middle" font-size="11.5" fill="#BDBDBD">0 stars yet</text>
+    <rect x="716" y="478" width="11" height="11" rx="3" fill="#E50914"/><text class="txt" x="736" y="488" font-size="12.5" font-weight="600" fill="#FFFFFF">vps-monitor</text><text class="mono" x="952" y="488" text-anchor="end" font-size="11.5" fill="#E50914">0.0%</text><text class="mono" x="736" y="503" font-size="10.2" fill="#BDBDBD">0 stars</text><rect x="716" y="514" width="11" height="11" rx="3" fill="#FFFFFF"/><text class="txt" x="736" y="524" font-size="12.5" font-weight="600" fill="#FFFFFF">mc</text><text class="mono" x="952" y="524" text-anchor="end" font-size="11.5" fill="#E50914">0.0%</text><text class="mono" x="736" y="539" font-size="10.2" fill="#BDBDBD">0 stars</text>
+  </g>
+  <text class="mono" x="500" y="664" text-anchor="middle" font-size="10" fill="#BDBDBD">SOURCE: GitHub Public REST API &amp; calendar · FETCHED Dec 26, 2026</text>
+</svg>
