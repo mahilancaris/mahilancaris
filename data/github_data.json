@@ -1,6 +1,6 @@
 {
-  "fetched_at": "2026-12-26T14:02:35Z",
-  "source": "rest",
+  "fetched_at": "2026-12-27T10:22:14Z",
+  "source": "graphql",
   "user": {
     "login": "mahilancaris",
     "id": 45777549,
@@ -11,17 +11,75 @@
     "bio": "",
     "followers": 0,
     "following": 0,
-    "public_repos": 2,
+    "public_repos": 6,
     "html_url": "https://github.com/mahilancaris"
   },
   "stats": {
     "stars": 0,
     "forks": 0,
     "followers": 0,
-    "contributions_year": 8,
-    "repos": 2
+    "contributions_year": 21,
+    "repos": 6
   },
   "repos": [
+    {
+      "name": "apwebx-biomaker",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-26T15:03:36Z",
+      "updated_at": "2026-12-26T15:03:40Z",
+      "html_url": "https://github.com/mahilancaris/apwebx-biomaker",
+      "languages": {
+        "JavaScript": 82848,
+        "CSS": 26941,
+        "HTML": 21601
+      }
+    },
+    {
+      "name": "apwebx-qr-studio",
+      "description": "",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-26T14:47:26Z",
+      "updated_at": "2026-12-26T14:47:30Z",
+      "html_url": "https://github.com/mahilancaris/apwebx-qr-studio",
+      "languages": {
+        "JavaScript": 67018,
+        "CSS": 40916,
+        "HTML": 30580
+      }
+    },
+    {
+      "name": "apwebx-ui-kit",
+      "description": "",
+      "language": "HTML",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-26T14:32:42Z",
+      "updated_at": "2026-12-26T14:32:46Z",
+      "html_url": "https://github.com/mahilancaris/apwebx-ui-kit",
+      "languages": {
+        "HTML": 152371,
+        "CSS": 64265,
+        "JavaScript": 44783
+      }
+    },
+    {
+      "name": "mahilancaris",
+      "description": "Animated lavender dot-matrix GitHub profile README for APWebX",
+      "language": "Python",
+      "stars": 0,
+      "forks": 0,
+      "pushed_at": "2026-12-26T14:18:08Z",
+      "updated_at": "2026-12-26T14:26:28Z",
+      "html_url": "https://github.com/mahilancaris/mahilancaris",
+      "languages": {
+        "Python": 77211
+      }
+    },
     {
       "name": "vps-monitor",
       "description": "",
@@ -55,21 +113,17 @@
     }
   ],
   "languages_bytes": {
+    "HTML": 206468,
+    "Python": 205371,
+    "JavaScript": 197640,
     "TypeScript": 187275,
-    "Python": 128160,
+    "CSS": 135822,
     "Shell": 5081,
-    "CSS": 3700,
-    "JavaScript": 2991,
-    "HTML": 1916,
     "Dockerfile": 912,
     "Mako": 510
   },
   "last_30_contributions": [
     {
-      "date": "2026-11-27",
-      "count": 0
-    },
-    {
       "date": "2026-11-28",
       "count": 0
     },
@@ -183,15 +237,15 @@
     },
     {
       "date": "2026-12-26",
+      "count": 13
+    },
+    {
+      "date": "2026-12-27",
       "count": 0
     }
   ],
   "last_30_forks": [
     {
-      "date": "2026-11-27",
-      "count": 0
-    },
-    {
       "date": "2026-11-28",
       "count": 0
     },
@@ -305,6 +359,10 @@
     },
     {
       "date": "2026-12-26",
+      "count": 0
+    },
+    {
+      "date": "2026-12-27",
       "count": 0
     }
   ]
